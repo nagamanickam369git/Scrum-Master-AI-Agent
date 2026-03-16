@@ -1,0 +1,52 @@
+{
+  "tasks": [
+    {
+      "id": "TK-99332",
+      "title": "[Title: Notification System]",
+      "description": "[Description: Implement a notification system to notify users of new updates and changes.]",
+      "status": "inprogress",
+      "priority": "medium",
+      "createdAt": "2026-03-10T18:09:10.627744Z"
+    },
+    {
+      "id": "TK-37474",
+      "title": "Socket work",
+      "description": "[Check the socket connection for the notification system.]",
+      "status": "inprogress",
+      "priority": "medium",
+      "createdAt": "2026-03-10T18:10:30.792021Z"
+    },
+    {
+      "id": "TK-99776",
+      "title": "Title: About Screen \u2013 API Integration",
+      "description": "Integrate the About screen with the backend API to fetch and display the required content dynamically. Ensure proper error handling and loading states.",
+      "status": "completed",
+      "priority": "medium",
+      "createdAt": "2026-03-10T19:38:08.877625Z"
+    },
+    {
+      "id": "TK-73432",
+      "title": "Title: About Screen \u2013 Navigation Handling",
+      "description": "Implement navigation logic for the About screen, ensuring proper routing and smooth transitions when users access or exit the screen.",
+      "status": "inprogress",
+      "priority": "medium",
+      "createdAt": "2026-03-10T19:38:48.890925Z"
+    },
+    {
+      "id": "TK-56121",
+      "title": "Title: About Screen \u2013 UI Styling Improvements",
+      "description": "Apply the required UI styles to the About screen components to match the design guidelines. Ensure consistent fonts, colors, and spacing.",
+      "status": "todo",
+      "priority": "medium",
+      "createdAt": "2026-03-10T19:40:41.296789Z"
+    },
+    {
+      "id": "TK-94145",
+      "title": "Title: About Screen \u2013 Image and Asset Integration",
+      "description": "Add and configure the required images and assets for the About screen. Ensure proper sizing, optimization, and alignment within the layout.",
+      "status": "completed",
+      "priority": "medium",
+      "createdAt": "2026-03-10T19:40:41.307291Z"
+    }
+  ]
+}
